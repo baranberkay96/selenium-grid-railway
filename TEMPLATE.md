@@ -1,4 +1,4 @@
-# TEMPLATE: Selenium Grid 4.54 (Chrome + Firefox, Password)
+# TEMPLATE: Selenium Grid (Chrome + Firefox, Password)
 
 Composer spec. `template.json` is the machine-readable copy.
 
